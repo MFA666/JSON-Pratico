@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo JSON</title>
+</head>
+<body>
+    <h1>Dados do aluno</h1>
+    <p id="resultado"></p>
+
+    <script>
+        const json = '{"nome":"Tico","curso":"Ciência de Dados","nota":9.5}';
+
+        const aluno = JSON.parse(json);
+
+        document.getElementById("resultado").innerHTML =
+            "Nome: " + aluno.nome + "<br>" +
+            "Curso: " + aluno.curso + "<br>" +
+            "Nota: " + aluno.nota;
+    </script>
+</body>
+</html>
